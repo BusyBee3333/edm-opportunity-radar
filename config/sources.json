@@ -1,0 +1,77 @@
+{
+  "description": "Search queries and known hubs for the EDM Opportunity Radar. Edit to tune discovery scope.",
+  "searchQueries": [
+    { "category": "remix-contest", "query": "EDM remix contest {YEAR} open now" },
+    { "category": "remix-contest", "query": "electronic music remix competition {MONTH} {YEAR}" },
+    { "category": "remix-contest", "query": "house music remix contest stems download {YEAR}" },
+    { "category": "remix-contest", "query": "Spinnin Records remix contest {YEAR}" },
+    { "category": "remix-contest", "query": "Monstercat remix competition {YEAR}" },
+    { "category": "remix-contest", "query": "bass music remix contest {YEAR}" },
+    { "category": "remix-contest", "query": "drum and bass remix competition {YEAR}" },
+    { "category": "open-decks", "query": "open decks DJ competition {YEAR}" },
+    { "category": "open-decks", "query": "DJ contest festival slot {YEAR} electronic" },
+    { "category": "open-decks", "query": "beatport DJ competition {YEAR}" },
+    { "category": "festival-application", "query": "electronic festival artist application open {YEAR}" },
+    { "category": "festival-application", "query": "EDM festival lineup submission {YEAR}" },
+    { "category": "festival-application", "query": "music festival vendor application electronic {YEAR} summer" },
+    { "category": "label-demo", "query": "EDM label accepting demos {MONTH} {YEAR}" },
+    { "category": "label-demo", "query": "house music label demo submission open {YEAR}" },
+    { "category": "label-demo", "query": "techno label A&R demo submission {YEAR}" },
+    { "category": "support-slot", "query": "opening act electronic music tour {YEAR} submission" },
+    { "category": "support-slot", "query": "DJ support slot tour application {YEAR}" },
+    { "category": "remix-contest", "query": "site:skiomusic.com remix contest {YEAR}" },
+    { "category": "remix-contest", "query": "site:metapop.com remix contest {YEAR}" },
+    { "category": "remix-contest", "query": "site:labelradar.com remix contest {YEAR}" },
+    { "category": "remix-contest", "query": "skio music remix opportunity {MONTH} {YEAR}" }
+  ],
+  "knownHubs": [
+    {
+      "title": "Skiomusic Remix Contests",
+      "url": "https://www.skiomusic.com/contests",
+      "category": "remix-contest",
+      "credibility": "high"
+    },
+    {
+      "title": "Metapop Remix & Production Contests",
+      "url": "https://www.metapop.com/groups/contests",
+      "category": "remix-contest",
+      "credibility": "high"
+    },
+    {
+      "title": "Beatport DJ & Remix Competitions",
+      "url": "https://www.beatport.com/competitions",
+      "category": "remix-contest",
+      "credibility": "high"
+    },
+    {
+      "title": "LabelRadar Contests",
+      "url": "https://www.labelradar.com",
+      "category": "remix-contest",
+      "credibility": "high"
+    },
+    {
+      "title": "Insomniac Discovery Project",
+      "url": "https://discoveryproject.insomniac.com/",
+      "category": "open-decks",
+      "credibility": "high"
+    },
+    {
+      "title": "Tomorrowland",
+      "url": "https://www.tomorrowland.com/",
+      "category": "festival-application",
+      "credibility": "high"
+    },
+    {
+      "title": "Reddit r/edmproduction",
+      "url": "https://www.reddit.com/r/edmproduction/",
+      "category": "remix-contest",
+      "credibility": "medium"
+    },
+    {
+      "title": "Resident Advisor",
+      "url": "https://ra.co/events",
+      "category": "support-slot",
+      "credibility": "high"
+    }
+  ]
+}

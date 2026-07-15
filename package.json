@@ -1,0 +1,12 @@
+{
+  "name": "edm-opportunity-radar",
+  "version": "1.0.0",
+  "description": "Daily scanner for EDM remix contests, DJ competitions, label submissions, festival applications, and support slot opportunities. Designed to run as a Clawdbot cron job on any node (e.g. Oogie).",
+  "scripts": {
+    "discover": "node src/discover.js",
+    "digest": "node src/digest.js",
+    "run": "node src/discover.js && node src/digest.js"
+  },
+  "type": "module",
+  "license": "MIT"
+}

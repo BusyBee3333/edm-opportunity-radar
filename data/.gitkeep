@@ -1,0 +1,5 @@
+# data/ directory
+
+This directory is generated at runtime. The discover step writes `raw-opportunities.json` and the digest step writes `digest-YYYY-MM-DD.md`.
+
+Historical digests are kept for reference but are not required for the scanner to run.

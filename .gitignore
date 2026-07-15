@@ -1,0 +1,5 @@
+node_modules/
+data/raw-opportunities.json
+data/digest-*.md
+.DS_Store
+*.log
